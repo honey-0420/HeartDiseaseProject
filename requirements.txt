@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+wfdb
+torch
+torchvision
+pymupdf
+pytesseract
+opencv-python
+streamlit
+joblib
